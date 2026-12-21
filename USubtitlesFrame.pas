@@ -26,8 +26,8 @@ type
     RadioGroupSubs: TRadioGroup;
     procedure btnCheckSubsClick(Sender: TObject);
     procedure btnDownloadSubClick(Sender: TObject);
-    procedure edtSubFormatChangeBounds(Sender: TObject);
-    procedure edtSubLangChangeBounds(Sender: TObject);
+    procedure edtSubFormatExit(Sender: TObject);
+    procedure edtSubLangExit(Sender: TObject);
     procedure LoadSettingsIntoGUI();
     constructor Create(AOwner: TComponent);
     procedure RadioGroupSubsSelectionChanged(Sender: TObject);
@@ -164,19 +164,16 @@ begin
   RunTab(subs_args, [subs_args, 'Downloading subtitles:'], 'Subs');
 end;
 
-procedure TSubtitlesFrame.edtSubFormatChangeBounds(Sender: TObject);
+procedure TSubtitlesFrame.edtSubFormatExit(Sender: TObject);
 begin
   g_PobierakSettings.s_SubFormat := edtSubFormat.text;
   AppGlobalSettings.G_SubFmt := edtSubFormat.text;
 end;
 
-procedure TSubtitlesFrame.edtSubLangChangeBounds(Sender: TObject);
+procedure TSubtitlesFrame.edtSubLangExit(Sender: TObject);
 begin
   g_PobierakSettings.s_SubLang := edtSubLang.text;
   AppGlobalSettings.G_SubLang := edtSubLang.text;
 end;
-
-
-
 
 end.

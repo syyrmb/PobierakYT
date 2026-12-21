@@ -10,11 +10,13 @@
       <SessionStorage Value="InProjectDir"/>
       <Title Value="PobierakYT"/>
       <Scaled Value="True"/>
+      <UseAppBundle Value="False"/>
       <ResourceType Value="res"/>
       <UseXPManifest Value="True"/>
       <XPManifest>
         <DpiAware Value="True/PM_V2"/>
         <LongPathAware Value="True"/>
+        <AnsiUTF8 Value="True"/>
         <TextName Value="PobierakYT"/>
         <TextDesc Value="Retro-style yt-dlp GUI"/>
       </XPManifest>
@@ -81,6 +83,9 @@
           </SearchPaths>
           <CodeGeneration>
             <SmartLinkUnit Value="True"/>
+            <TargetProcessor Value="COREAVX2"/>
+            <TargetCPU Value="x86_64"/>
+            <TargetOS Value="win64"/>
             <Optimizations>
               <OptimizationLevel Value="3"/>
             </Optimizations>
@@ -91,6 +96,7 @@
               <GenerateDebugInfo Value="False"/>
               <RunWithoutDebug Value="True"/>
               <DebugInfoType Value="dsDwarf3"/>
+              <StripSymbols Value="True"/>
             </Debugging>
             <LinkSmart Value="True"/>
             <Options>

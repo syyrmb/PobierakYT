@@ -3,14 +3,14 @@
   <ProjectSession>
     <PathDelim Value="\"/>
     <Version Value="12"/>
-    <BuildModes Active="Default"/>
+    <BuildModes Active="Release"/>
     <Units>
       <Unit>
         <Filename Value="PobierakYT.lpr"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="5"/>
-        <CursorPos X="5" Y="33"/>
-        <UsageCount Value="84"/>
+        <EditorIndex Value="6"/>
+        <CursorPos X="9" Y="15"/>
+        <UsageCount Value="85"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -20,9 +20,9 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="MainForm"/>
-        <TopLine Value="32"/>
+        <TopLine Value="158"/>
         <CursorPos Y="39"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -30,7 +30,7 @@
         <Filename Value="runexternal.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="RunExternal"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="pobierak.engine.pas"/>
@@ -38,23 +38,24 @@
         <UnitName Value="pobierak.Engine"/>
         <EditorIndex Value="3"/>
         <CursorPos X="80" Y="56"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="pobierak.settings.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="7"/>
-        <TopLine Value="74"/>
-        <CursorPos X="20" Y="92"/>
-        <UsageCount Value="84"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="8"/>
+        <TopLine Value="253"/>
+        <CursorPos X="75" Y="269"/>
+        <UsageCount Value="85"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="copyttab.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="copyTTab"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="memothread.pas"/>
@@ -63,14 +64,14 @@
         <EditorIndex Value="1"/>
         <TopLine Value="97"/>
         <CursorPos Y="138"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="debugutils.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="debugUtils"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="uoptionsframe.pas"/>
@@ -80,9 +81,9 @@
         <ResourceBaseClass Value="Frame"/>
         <UnitName Value="UOptionsFrame"/>
         <EditorIndex Value="4"/>
-        <TopLine Value="394"/>
-        <CursorPos X="3" Y="408"/>
-        <UsageCount Value="84"/>
+        <TopLine Value="356"/>
+        <CursorPos X="16" Y="405"/>
+        <UsageCount Value="85"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -93,7 +94,7 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Frame"/>
         <UnitName Value="USingleVideoFrame"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="wcustomformatlist.pas"/>
@@ -102,7 +103,7 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Frame"/>
         <UnitName Value="WCustomFormatList"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="customformatsform.pas"/>
@@ -111,10 +112,10 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="CustomFormatsForm"/>
-        <EditorIndex Value="6"/>
+        <EditorIndex Value="7"/>
         <TopLine Value="31"/>
         <CursorPos X="4"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -122,13 +123,13 @@
         <Filename Value="c_urlstatictext.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="c_URLStaticText"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="decorator_statictext_link.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="decorator_StaticText_Link"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="folderbuttonframeunit.pas"/>
@@ -137,7 +138,7 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Frame"/>
         <UnitName Value="FolderButtonFrameUnit"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="uvideosframe.pas"/>
@@ -146,11 +147,10 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Frame"/>
         <UnitName Value="UVideosFrame"/>
-        <IsVisibleTab Value="True"/>
         <EditorIndex Value="2"/>
-        <TopLine Value="70"/>
-        <CursorPos X="3" Y="95"/>
-        <UsageCount Value="84"/>
+        <TopLine Value="180"/>
+        <CursorPos X="40" Y="190"/>
+        <UsageCount Value="85"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -158,19 +158,19 @@
         <Filename Value="pobierakcommontypes.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="pobierak.commonTypes"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="killprocesstree.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="KillProcessTree"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
       <Unit>
         <Filename Value="sendkillsignal.pas"/>
         <IsPartOfProject Value="True"/>
         <UnitName Value="SendKillSignal"/>
-        <UsageCount Value="84"/>
+        <UsageCount Value="85"/>
       </Unit>
     </Units>
     <RunParams>

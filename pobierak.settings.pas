@@ -266,8 +266,8 @@ begin
       Ini.WriteString('Main', 'FFMPG_FOLDER', s_FFMPG_FOLDER);
       Ini.WriteString('Main', 'OutputFolder', s_OutputFolder);
       Ini.WriteString('Main', 'Proxy', s_Proxy);
-      Ini.WriteString('Main', 'Cookiedir', s_Cookiedir);
-      Ini.WriteString('Main', 'JSruntimedir', s_JSruntimedir);
+      Ini.WriteString('Main', 'Cookiedir', AppGlobalSettings.G_CookieDir);
+      Ini.WriteString('Main', 'JSruntimedir', AppGlobalSettings.G_JsDir);
       Ini.WriteInteger('Main', 'CustomOutputIdx', s_CustomOutputIdx);
       Ini.WriteInteger('Main', 'BrowserIdx', s_BrowserIdx);
       Ini.WriteInteger('Main', 'JSruntimeIdx', s_JSruntimeIdx);
@@ -276,8 +276,8 @@ begin
       Ini.WriteBool ('Main', 'UseCustomOutput', s_UseCustomOutput);
       Ini.WriteBool ('Main', 'UseCookie', s_UseCookie);
       Ini.WriteBool ('Main', 'SetJSruntime', s_SetJSruntime);
-      Ini.WriteString('Main', 'SubtitleLang', s_SubLang);
-      Ini.WriteString('Main', 'SubtitleFormat', s_SubFormat);
+      Ini.WriteString('Main', 'SubtitleLang', AppGlobalSettings.G_SubLang);
+      Ini.WriteString('Main', 'SubtitleFormat', AppGlobalSettings.G_SubFmt);
       Ini.UpdateFile();
     except
       on E: Exception do
