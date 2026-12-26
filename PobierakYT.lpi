@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CONFIG>
   <ProjectOptions>
-    <Version Value="12"/>
+    <Version Value="13"/>
     <PathDelim Value="\"/>
     <General>
       <Flags>
@@ -15,8 +15,6 @@
       <UseXPManifest Value="True"/>
       <XPManifest>
         <DpiAware Value="True/PM_V2"/>
-        <LongPathAware Value="True"/>
-        <AnsiUTF8 Value="True"/>
         <TextName Value="PobierakYT"/>
         <TextDesc Value="Retro-style yt-dlp GUI"/>
       </XPManifest>
@@ -25,8 +23,8 @@
     <VersionInfo>
       <UseVersionInfo Value="True"/>
       <MajorVersionNr Value="1"/>
-      <MinorVersionNr Value="2"/>
-      <StringTable CompanyName="CelularBat" FileDescription="Retro-style yt-dlp GUI" InternalName="https://github.com/CelularBat/PobierakYT" LegalCopyright="GPLv3 https://www.gnu.org/licenses/gpl-3.0.html" ProductName="PobierakYT"/>
+      <MinorVersionNr Value="4"/>
+      <StringTable CompanyName="CelularBat/syyrmb" FileDescription="Retro-style yt-dlp GUI" InternalName="https://github.com/syyrmb/PobierakYT" LegalCopyright="GPLv3 https://www.gnu.org/licenses/gpl-3.0.html" ProductName="PobierakYT"/>
     </VersionInfo>
     <BuildModes>
       <Item Name="Default" Default="True"/>

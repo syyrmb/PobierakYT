@@ -257,7 +257,7 @@ begin
         Result := Result + #13#10 + 'Project site: ' +
           FileVersionInfo.VersionStrings.Values['InternalName'];
       if FileVersionInfo.VersionStrings.Values['LegalCopyright'] <> '' then
-        Result := Result + #13#10 + 'Licence: ' +
+        Result := Result + #13#10 + 'License: ' +
           FileVersionInfo.VersionStrings.Values['LegalCopyright'];
 
     finally
